@@ -2,3 +2,5 @@ Amazon Reviews have created a legacy as Amazon was the first company to incorpor
 
 
 When I think of why Amazon reviews came to be I think about all the terrible advice I have gotten from sales associates that clearly have never tried out a product. I think the whole point of online reviews was to connect people from all around the world to each other in order to see how products performed. 
+
+Based on data I found sales increase if there are more than 5 reviews. Sales also increase when the average star rating is above 4. 
